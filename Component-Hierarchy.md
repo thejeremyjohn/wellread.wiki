@@ -7,8 +7,26 @@
     - Suggested Content (below)
   - Footer
 
-
 + Dashboard
-  - Shelf Currently
-  - Updates Feed
+  - Shelves (left)
+  - Updates Feed (center)
+  - Suggested Content (right)
+
++ Profile
+  - Profile Section and Ratings (left)
+  - Friends, etc (right)
+
++ Bookshelf aka My Books
+  - Bookshelf Panel (left)
+  - Books w/ ratings, date, etc (right) 
+
++ Book Show
+  - (center)
+    - Book Details
+    - Reader q&a
+    - Review
+  - (right)
+    - "Readers Also Enjoyed"
+    - Genres
+    - Author Info
   

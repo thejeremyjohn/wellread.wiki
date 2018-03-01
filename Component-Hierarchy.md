@@ -1,4 +1,4 @@
-+ Wellread
++ Wellread (landing page)
   - NavBar
     - Logo (left)
     - Session Form (right)

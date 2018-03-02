@@ -6,12 +6,14 @@
             author: 'Charles Bukowski',
             title: 'Post Office',
             description: 'The first and perhaps most underappreciated novel by Charles Bukowski...'
+            review_ids: [1, 2, 3, 5, 8]
           },
           2: {
             id: 2,
             author: 'Karl Marx',
             title: 'The Communist Manifesto',
             description: 'An aptly named book by an esteemed German politico-philosopher...'
+            review_ids: [13, 21, 34, 55]
           }
         },
         users: {

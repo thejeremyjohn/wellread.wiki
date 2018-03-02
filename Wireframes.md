@@ -1,2 +1,2 @@
 Book Show (will fix)
-![](https://github.com/thejeremyjohn/wellread/blob/master/wiki/wireframes/book_show_wire.png)
+![](https://github.com/thejeremyjohn/wellread/blob/master/wiki/wireframes/book%23show.xml)

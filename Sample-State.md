@@ -10,7 +10,7 @@
           2: {
             id: 2,
             author: 'Karl Marx',
-            title: 'The Communist Manifest',
+            title: 'The Communist Manifesto',
             description: 'An aptly named book by an esteemed German politico-philosopher...'
           }
         },

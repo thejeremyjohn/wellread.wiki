@@ -14,7 +14,7 @@
 
 + Profile
   - Profile Section and Ratings (left)
-  - Friends, etc (right)
+  - placeholder friends, etc (right)
 
 + Bookshelf aka My Books
   - Bookshelf Panel (left)

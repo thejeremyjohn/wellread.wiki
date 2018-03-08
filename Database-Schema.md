@@ -57,6 +57,7 @@
 | `rating `         | integer   |                                |
 | `body`            | text      |                                |
 | `user_id`         | integer   | not null, indexed, foreign key |
+| `book_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 

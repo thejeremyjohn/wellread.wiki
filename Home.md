@@ -5,7 +5,7 @@ Welcome to the wellread wiki!
 [Wellread Heroku]() 
 
 + [MVP list](mvp-list)
-+ [Schema](database-schema)
++ [Database Schema](database-schema)
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)

@@ -29,8 +29,7 @@
             id: 1,
             rating: 5,
             body: 'Oh my gosh, i read sooooo many books and all of them suck compared to this one because feels!!'
-            user_id: 14,
-            book_id: 21
+            user_id: 14
           }
         }
       },

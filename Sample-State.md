@@ -5,6 +5,7 @@
             id: 1,
             author: 'Charles Bukowski',
             title: 'Post Office',
+            img_url: 'https://images.gr-assets.com/books/1424999238l/51504.jpg',
             description: 'The first and perhaps most underappreciated novel by Charles Bukowski...'
             review_ids: [1, 2, 3, 5, 8]
           },
@@ -12,6 +13,7 @@
             id: 2,
             author: 'Karl Marx',
             title: 'The Communist Manifesto',
+            img_url: 'https://images.gr-assets.com/books/1420003664l/30474.jpg',
             description: 'An aptly named book by an esteemed German politico-philosopher...'
             review_ids: [13, 21, 34, 55]
           }
